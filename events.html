@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Management | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Event Management</h1>
+    <p>Join our upcoming community events, inspect schedules and venues, or view past event highlights.</p>
+  </div>
+
+  <!-- 1. Upcoming Events -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Upcoming Events</h2>
+      <p class="section-subtitle">Click "Event Details" for full info or "Register" to book your seat.</p>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/event1.svg" alt="Charity Marathon">
+          <span class="badge badge-orange">20 Dec 2026</span>
+          <h3>Annual Charity Marathon</h3>
+          <p><strong>Venue:</strong> Central Park Track, Gate 2</p>
+          <p>5 KM community fun run by students and families to raise money for school libraries.</p>
+          <button class="btn" onclick="openModal('Annual Charity Marathon', '<p><strong>Date:</strong> 20 Dec 2026 (6:30 AM - 10:30 AM)</p><p><strong>Venue:</strong> Central Park Track, Gate 2, New Delhi</p><p><strong>Details:</strong> Free T-shirt, participation medal, and healthy breakfast for all runners.</p>')">Event Details</button>
+          <button class="btn btn-orange" onclick="selectEventForForm('Annual Charity Marathon (20 Dec 2026)')">Register</button>
+        </div>
+
+        <div class="card">
+          <img src="images/health.svg" alt="Winter Health Camp">
+          <span class="badge badge-orange">28 Dec 2026</span>
+          <h3>Winter Blanket &amp; Health Camp</h3>
+          <p><strong>Venue:</strong> Seva Nagar Community Hall</p>
+          <p>Free general checkup, eye screening, and warm blanket distribution for senior citizens.</p>
+          <button class="btn" onclick="openModal('Winter Blanket &amp; Health Camp', '<p><strong>Date:</strong> 28 Dec 2026 (9:00 AM - 3:00 PM)</p><p><strong>Venue:</strong> Seva Nagar Community Hall, Sector 4</p><p><strong>Details:</strong> 5 volunteer doctors from City Care Hospital will provide free consultations and medicines.</p>')">Event Details</button>
+          <button class="btn btn-orange" onclick="selectEventForForm('Winter Blanket &amp; Health Camp (28 Dec 2026)')">Register</button>
+        </div>
+
+        <div class="card">
+          <img src="images/environment.svg" alt="Eco Sapling Drive">
+          <span class="badge badge-orange">10 Jan 2027</span>
+          <h3>Green School Sapling Drive</h3>
+          <p><strong>Venue:</strong> Sunrise Govt School Ground</p>
+          <p>Planting 500 fruit and shade saplings with Class 8 and Class 9 eco-club students.</p>
+          <button class="btn" onclick="openModal('Green School Sapling Drive', '<p><strong>Date:</strong> 10 Jan 2027 (8:00 AM - 12:00 PM)</p><p><strong>Venue:</strong> Sunrise Govt School Ground, Rampur</p><p><strong>Details:</strong> Saplings, compost, and gardening tools will be provided at the venue.</p>')">Event Details</button>
+          <button class="btn btn-orange" onclick="selectEventForForm('Green School Sapling Drive (10 Jan 2027)')">Register</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Event Schedule & 3. Event Venue -->
+  <section class="alt-bg">
+    <div class="container grid-2">
+      <div class="card">
+        <span class="badge">Timetable</span>
+        <h3>Event Schedule (Annual Charity Marathon)</h3>
+        <table>
+          <tr>
+            <th>Time</th>
+            <th>Activity</th>
+          </tr>
+          <tr>
+            <td>06:30 AM</td>
+            <td>Participant Check-in &amp; T-Shirt Pickup</td>
+          </tr>
+          <tr>
+            <td>07:00 AM</td>
+            <td>Warm-up Zumba &amp; Welcome Speech</td>
+          </tr>
+          <tr>
+            <td>07:30 AM</td>
+            <td>5 KM Run Flag-off</td>
+          </tr>
+          <tr>
+            <td>09:00 AM</td>
+            <td>Medal Distribution &amp; Healthy Breakfast</td>
+          </tr>
+          <tr>
+            <td>10:00 AM</td>
+            <td>Thank You Note &amp; Closing</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <span class="badge">Location Info</span>
+        <h3>Event Venue Details</h3>
+        <p><strong>Main Venue:</strong> Central Park Track, Gate 2, Green Park Road, New Delhi - 110016</p>
+        <p><strong>Nearest Metro:</strong> Green Park Metro Station (5 min walk)</p>
+        <p><strong>Facilities Available:</strong></p>
+        <ul style="padding-left: 18px; color: #444;">
+          <li>Drinking water &amp; ORS stations every 1 km</li>
+          <li>First-aid ambulance &amp; medical desk</li>
+          <li>Free bicycle &amp; car parking area</li>
+          <li>Volunteer help desk at Gate 2</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Past Events -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Past Events</h2>
+      <p class="section-subtitle">A look back at our successful community drives from earlier this year.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge">14 Nov 2026</span>
+          <h3>Children's Day Science Fair</h3>
+          <p><strong>Venue:</strong> Hope Hands Center, Rampur</p>
+          <p>180 students showcased simple science models and won library book prizes.</p>
+        </div>
+        <div class="card">
+          <span class="badge">02 Oct 2026</span>
+          <h3>Swachh Neighborhood Cleanliness Drive</h3>
+          <p><strong>Venue:</strong> Riverbank Market Road</p>
+          <p>95 volunteers collected 300 kg of plastic waste for recycling.</p>
+        </div>
+        <div class="card">
+          <span class="badge">15 Aug 2026</span>
+          <h3>Independence Day Book Donation</h3>
+          <p><strong>Venue:</strong> City Community Park</p>
+          <p>Collected 1,400 used storybooks and textbooks for village libraries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Event Registration Form -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Event Registration</h2>
+      <p class="section-subtitle">Fill out this simple form to register for any upcoming event.</p>
+      <div class="form-box">
+        <form onsubmit="submitEventRegistration(event)">
+          <div class="form-group">
+            <label for="eventSelect">Select Event</label>
+            <select id="eventSelect" required>
+              <option value="Annual Charity Marathon (20 Dec 2026)">Annual Charity Marathon (20 Dec 2026)</option>
+              <option value="Winter Blanket &amp; Health Camp (28 Dec 2026)">Winter Blanket &amp; Health Camp (28 Dec 2026)</option>
+              <option value="Green School Sapling Drive (10 Jan 2027)">Green School Sapling Drive (10 Jan 2027)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regName">Full Name</label>
+            <input type="text" id="regName" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <input type="email" id="regEmail" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Phone Number</label>
+            <input type="tel" id="regPhone" placeholder="Enter 10-digit phone number" required>
+          </div>
+          <div class="form-group">
+            <label for="regParticipants">Number of Participants</label>
+            <input type="number" id="regParticipants" min="1" max="10" value="1" required>
+          </div>
+          <button type="submit" class="btn btn-orange">Confirm Event Registration</button>
+          <div id="eventRegMsg" class="message-box"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h2 id="modalTitle" style="color: #1b5e20; margin-bottom: 12px;"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

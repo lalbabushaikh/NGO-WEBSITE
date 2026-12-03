@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Now | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav active">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Donation Module</h1>
+    <p>Choose One-Time or Monthly donation, select a cause, enter donor details, and download your Donation Receipt.</p>
+  </div>
+
+  <!-- Donation Categories Overview -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">How Your Donation Helps</h2>
+      <p class="section-subtitle">Select any category in the form below to support the cause closest to your heart.</p>
+      <div class="grid-4">
+        <div class="card">
+          <h3>Rs. 500</h3>
+          <p>Provides school books and stationery for 1 child for a full year.</p>
+        </div>
+        <div class="card">
+          <h3>Rs. 1,000</h3>
+          <p>Covers a health checkup and medicines for 5 villagers.</p>
+        </div>
+        <div class="card">
+          <h3>Rs. 2,500</h3>
+          <p>Plants and protects 25 fruit &amp; shade trees in local schools.</p>
+        </div>
+        <div class="card">
+          <h3>Rs. 5,000</h3>
+          <p>Sponsors 1 sewing machine &amp; training kit for a rural woman.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate Now Form & Instant Donation Receipt -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Donate Now Form</h2>
+      <p class="section-subtitle">Simple and transparent giving. Every donation generates an instant receipt.</p>
+
+      <div class="form-box">
+        <form onsubmit="generateReceipt(event)">
+          <!-- One-Time vs Monthly Donation -->
+          <div class="form-group">
+            <label>1. Choose Donation Frequency</label>
+            <div class="type-toggle">
+              <button type="button" class="amt-btn type-btn active" onclick="setDonationType('One-Time Donation', this)">One-Time Donation</button>
+              <button type="button" class="amt-btn type-btn" onclick="setDonationType('Monthly Donation', this)">Monthly Donation</button>
+            </div>
+          </div>
+
+          <!-- Donation Categories -->
+          <div class="form-group">
+            <label for="donationCategory">2. Select Donation Category</label>
+            <select id="donationCategory" required>
+              <option value="Education Campaigns">Education Campaigns</option>
+              <option value="Health Campaigns">Health Campaigns</option>
+              <option value="Women's Empowerment">Women's Empowerment</option>
+              <option value="Child Welfare">Child Welfare</option>
+              <option value="Environmental Campaigns">Environmental Campaigns</option>
+              <option value="Animal Welfare">Animal Welfare</option>
+              <option value="Disaster Relief">Disaster Relief</option>
+              <option value="General NGO Fund">General NGO Fund</option>
+            </select>
+          </div>
+
+          <!-- Donation Amount Selection -->
+          <div class="form-group">
+            <label>3. Donation Amount Selection (in Rs.)</label>
+            <div class="amount-buttons">
+              <button type="button" class="amt-btn active" onclick="selectAmount(500, this)">Rs. 500</button>
+              <button type="button" class="amt-btn" onclick="selectAmount(1000, this)">Rs. 1,000</button>
+              <button type="button" class="amt-btn" onclick="selectAmount(2500, this)">Rs. 2,500</button>
+              <button type="button" class="amt-btn" onclick="selectAmount(5000, this)">Rs. 5,000</button>
+            </div>
+            <label for="donationAmount">Or Enter Custom Amount (Rs.)</label>
+            <input type="number" id="donationAmount" value="500" min="50" required>
+          </div>
+
+          <!-- Donor Details -->
+          <h3 style="color: #1b5e20; margin: 18px 0 10px 0;">4. Donor Details</h3>
+          <div class="form-group">
+            <label for="donorName">Full Name</label>
+            <input type="text" id="donorName" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="donorEmail">Email Address</label>
+            <input type="email" id="donorEmail" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="donorPhone">Phone Number</label>
+            <input type="tel" id="donorPhone" placeholder="Enter 10-digit phone number" required>
+          </div>
+          <div class="form-group">
+            <label for="donorAddress">City / Address (Optional)</label>
+            <input type="text" id="donorAddress" placeholder="e.g., New Delhi">
+          </div>
+          <div class="form-group">
+            <label for="paymentMode">Payment Method</label>
+            <select id="paymentMode">
+              <option>UPI / QR Code</option>
+              <option>Debit / Credit Card</option>
+              <option>Net Banking</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-orange" style="width: 100%; font-size: 17px;">Complete Donation &amp; Get Receipt</button>
+        </form>
+
+        <!-- Donation Receipt (Shown after submit) -->
+        <div id="receiptBox" class="receipt-box" style="display: none;">
+          <h3 style="color: #1b5e20; text-align: center; margin-bottom: 10px;">OFFICIAL DONATION RECEIPT</h3>
+          <p style="text-align: center; font-size: 13px; margin-bottom: 14px;">Hope Hands Foundation | Reg No: NGO/2018/04512 | 80G Tax Exempt</p>
+          <table>
+            <tr><th>Receipt No.</th><td id="rId"></td></tr>
+            <tr><th>Date</th><td id="rDate"></td></tr>
+            <tr><th>Donor Name</th><td id="rName"></td></tr>
+            <tr><th>Contact</th><td id="rEmail"></td></tr>
+            <tr><th>Donation Type</th><td id="rType"></td></tr>
+            <tr><th>Category</th><td id="rCategory"></td></tr>
+            <tr><th>Amount Donated</th><td><strong id="rAmount" style="color: #1b5e20;"></strong></td></tr>
+          </table>
+          <p style="margin-top: 12px; font-size: 13px;">Thank you for your generous support! Please keep this receipt for your records.</p>
+          <button type="button" class="btn" style="margin-top: 10px;" onclick="window.print()">Print / Save Receipt</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
