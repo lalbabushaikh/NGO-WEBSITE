@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Reach out to us for volunteering, donations, partnerships, or any questions.</p>
+  </div>
+
+  <!-- Contact Form & Office Details -->
+  <section>
+    <div class="container grid-2">
+      <!-- Contact Form -->
+      <div class="card">
+        <h3>Send Us a Message (Contact Form)</h3>
+        <form onsubmit="submitContactForm(event)">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" placeholder="e.g., Volunteer Inquiry / Donation Help" required>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-orange">Send Message</button>
+          <div id="contactMsg" class="message-box"></div>
+        </form>
+      </div>
+
+      <!-- Office Address, Phone Numbers, Email Support, Office Hours -->
+      <div class="card">
+        <h3>Office Information</h3>
+        <p><strong>Office Address:</strong><br>
+        Hope Hands Foundation, 45 Green Park Road, Sector 4, New Delhi - 110016, India</p>
+
+        <p><strong>Phone Numbers:</strong><br>
+        Helpline: +91 98765 43210<br>
+        Office Landline: +91 11 2654 7890</p>
+
+        <p><strong>Email Support:</strong><br>
+        General &amp; Donations: <a href="mailto:help@hopehandsngo.org">help@hopehandsngo.org</a><br>
+        Volunteer Desk: <a href="mailto:volunteer@hopehandsngo.org">volunteer@hopehandsngo.org</a></p>
+
+        <p><strong>Office Hours:</strong><br>
+        Monday to Saturday: 9:30 AM - 6:00 PM<br>
+        Sunday: Field Camps Only (Office Closed)</p>
+
+        <h4 style="color: #1b5e20; margin-top: 14px;">Social Media Links</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://twitter.com" target="_blank">Twitter / X</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Maps Integration -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Find Us on Google Maps</h2>
+      <p class="section-subtitle">Visit our main office in Green Park, New Delhi.</p>
+      <div class="card" style="padding: 12px;">
+        <iframe
+          title="Hope Hands Foundation Office Map"
+          src="https://maps.google.com/maps?q=Green%20Park,%20New%20Delhi&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="320"
+          style="border: 0; border-radius: 6px;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frequently Asked Questions (FAQ) -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+      <p class="section-subtitle">Click on a question below to see the answer.</p>
+
+      <div class="faq-item open">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          1. How can school students (Class 8 or 9) volunteer with Hope Hands? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Students can join weekend book drives, tree plantation camps, or peer reading sessions with parent/guardian permission. Visit our <a href="volunteer.html">Volunteer page</a> to register.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          2. Will I receive a receipt after making a donation? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Yes! When you fill out the <a href="donate.html">Donate Now form</a>, an official printable Donation Receipt is generated immediately on your screen.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          3. Can I donate old books, clothes, or toys instead of money? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Yes, you can drop off clean clothes, school books, and stationery at our Green Park office between 9:30 AM and 6:00 PM (Monday to Saturday).
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          4. How do I know my donation is used properly? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          We publish audited <a href="about.html">Annual Reports (PDF)</a> every year and share regular progress updates on our <a href="projects.html">Projects page</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hope Hands Foundation | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 1. Hero Banner / Slider -->
+  <div class="hero-slider">
+    <div class="slide active">
+      <img src="images/hero1.svg" alt="Education for every child">
+      <div class="slide-caption">
+        <h2>Empowering Every Child Through Education</h2>
+        <p>Helping underprivileged children get school books, uniforms, and quality learning.</p>
+        <a href="campaigns.html" class="btn btn-orange">Explore Campaigns</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/hero2.svg" alt="Healthcare and clean water">
+      <div class="slide-caption">
+        <h2>Healthcare &amp; Clean Water For Rural Families</h2>
+        <p>Free mobile medical camps and clean drinking water in 22+ villages.</p>
+        <a href="donate.html" class="btn btn-orange">Support Our Work</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/hero3.svg" alt="Volunteers working together">
+      <div class="slide-caption">
+        <h2>Join 500+ Volunteers Making Real Change</h2>
+        <p>Your small step today can brighten someone's tomorrow.</p>
+        <a href="volunteer.html" class="btn btn-orange">Become a Volunteer</a>
+      </div>
+    </div>
+
+    <button class="slider-btn prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="slider-btn next-btn" onclick="changeSlide(1)">&#10095;</button>
+
+    <div class="slider-dots">
+      <span class="dot active" onclick="showSlide(0)"></span>
+      <span class="dot" onclick="showSlide(1)"></span>
+      <span class="dot" onclick="showSlide(2)"></span>
+    </div>
+  </div>
+
+  <!-- 2. NGO Introduction & 3. Mission & Vision -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Welcome to Hope Hands Foundation</h2>
+      <p class="section-subtitle">
+        Hope Hands Foundation is a non-profit organization started in 2018 to help children, women, elderly people,
+        animals, and the environment. Together with kind donors and student volunteers, we work to build a caring and fair society.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge">Our Mission</span>
+          <h3>Serving With Care &amp; Dignity</h3>
+          <p>
+            To provide free education, basic healthcare, women skill training, disaster relief, and environmental protection
+            to communities in need without any discrimination.
+          </p>
+        </div>
+        <div class="card">
+          <span class="badge">Our Vision</span>
+          <h3>A Happy, Self-Reliant Society</h3>
+          <p>
+            A world where every child goes to school, every family lives in good health, nature is protected,
+            and every person gets equal opportunities to grow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Impact Statistics -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Our Impact Statistics</h2>
+      <p class="section-subtitle">Numbers that show what our donors and volunteers have achieved together.</p>
+      <div class="grid-4">
+        <div class="stat-box">
+          <h3>18,500+</h3>
+          <p>Lives Touched</p>
+        </div>
+        <div class="stat-box">
+          <h3>4,200+</h3>
+          <p>Children Educated</p>
+        </div>
+        <div class="stat-box">
+          <h3>15,000+</h3>
+          <p>Trees Planted</p>
+        </div>
+        <div class="stat-box">
+          <h3>540+</h3>
+          <p>Active Volunteers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Featured Campaigns -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Featured Campaigns</h2>
+      <p class="section-subtitle">Support our active drives for education, health, and a greener planet.</p>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/education.svg" alt="Education Campaign">
+          <span class="badge">Education</span>
+          <h3>Back-to-School Kit Drive</h3>
+          <p>Providing school bags, notebooks, and stationery to 1,000 rural students before the new session.</p>
+          <a href="campaigns.html" class="btn">View Details</a>
+        </div>
+        <div class="card">
+          <img src="images/health.svg" alt="Health Campaign">
+          <span class="badge">Healthcare</span>
+          <h3>Mobile Health Checkup Van</h3>
+          <p>Bringing free doctors, eye tests, and basic medicines to remote villages every Sunday.</p>
+          <a href="campaigns.html" class="btn">View Details</a>
+        </div>
+        <div class="card">
+          <img src="images/environment.svg" alt="Environment Campaign">
+          <span class="badge">Environment</span>
+          <h3>Green School &amp; Clean River</h3>
+          <p>Planting 5,000 native saplings with school students and cleaning local water bodies.</p>
+          <a href="campaigns.html" class="btn">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Latest News & Events -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Latest News &amp; Events</h2>
+      <p class="section-subtitle">Stay updated with our recent announcements and upcoming community events.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge badge-orange">Upcoming Event</span>
+          <h3>Annual Charity Marathon 2026</h3>
+          <p><strong>Date:</strong> 20 Dec 2026 | <strong>Venue:</strong> Central Park</p>
+          <p>Join our 5 KM community run to raise funds for rural libraries.</p>
+          <a href="events.html" class="btn">Register Now</a>
+        </div>
+        <div class="card">
+          <span class="badge">NGO News</span>
+          <h3>New Learning Center Opened</h3>
+          <p><strong>Date:</strong> 15 Nov 2026</p>
+          <p>Hope Hands inaugurated its 6th evening learning center in Rampur for 120 children.</p>
+          <a href="blog.html" class="btn">Read News</a>
+        </div>
+        <div class="card">
+          <span class="badge badge-orange">Upcoming Event</span>
+          <h3>Free Winter Blanket &amp; Health Camp</h3>
+          <p><strong>Date:</strong> 28 Dec 2026 | <strong>Venue:</strong> Seva Nagar Hall</p>
+          <p>Distributing 800 warm blankets and conducting free health checkups.</p>
+          <a href="events.html" class="btn">See Schedule</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Success Stories -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Success Stories</h2>
+      <p class="section-subtitle">Real stories of hope and transformation from our community.</p>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/story1.svg" alt="Aarav Story">
+          <h3>Aarav Scored 92% in Class 10</h3>
+          <p>After joining our evening classes, Aarav went from working at a brick kiln to topping his school.</p>
+          <a href="blog.html">Read Full Story &rarr;</a>
+        </div>
+        <div class="card">
+          <img src="images/story2.svg" alt="Sunita Story">
+          <h3>Sunita Runs Her Own Tailoring Shop</h3>
+          <p>With 3 months of free sewing training, Sunita now earns independently and educates her 4 children.</p>
+          <a href="blog.html">Read Full Story &rarr;</a>
+        </div>
+        <div class="card">
+          <img src="images/story3.svg" alt="Rampur Story">
+          <h3>Clean Drinking Water in Rampur</h3>
+          <p>Our solar water filter project gave 350 families safe drinking water right inside their village.</p>
+          <a href="blog.html">Read Full Story &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Volunteer Highlights -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Volunteer Highlights</h2>
+      <p class="section-subtitle">Meet some of our dedicated students and community volunteers.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge">Star Volunteer</span>
+          <h3>Rohan Verma (120 Hours)</h3>
+          <p>Class 11 student who teaches basic Math and Science to 25 children every weekend.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Eco Champion</span>
+          <h3>Ananya Gupta (95 Hours)</h3>
+          <p>Organized tree plantation drives across 8 neighborhood schools and parks.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Health Helper</span>
+          <h3>Dr. Kabir Nair (150 Hours)</h3>
+          <p>Volunteers every Sunday at our mobile medical van providing free checkups.</p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 20px;">
+        <a href="volunteer.html" class="btn">Join as a Volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Donation Appeal -->
+  <section>
+    <div class="container">
+      <div class="appeal-banner">
+        <h2 style="color: #e65100; margin-bottom: 10px;">Your Small Help Can Change a Life!</h2>
+        <p style="max-width: 680px; margin: 0 auto 16px auto;">
+          Even Rs. 500 can buy school books for one child for a full year, or provide a week of healthy meals.
+          Donate one-time or monthly and receive an instant receipt.
+        </p>
+        <a href="donate.html" class="btn btn-orange">Donate Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Newsletter Subscription & Social Media Links -->
+  <section class="alt-bg">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Newsletter Subscription</h3>
+          <p>Subscribe with your email to get monthly updates about our campaigns, events, and stories.</p>
+          <form onsubmit="subscribeNewsletter(event)">
+            <div class="form-group">
+              <label for="newsletterEmail">Email Address</label>
+              <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+            </div>
+            <button type="submit" class="btn">Subscribe</button>
+            <div id="newsletterMsg" class="message-box"></div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Follow Us on Social Media</h3>
+          <p>Stay connected with Hope Hands Foundation and share our campaigns with your friends and family.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+            <a href="https://twitter.com" target="_blank">Twitter / X</a>
+            <a href="https://youtube.com" target="_blank">YouTube</a>
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+        <p>Reg No: NGO/2018/04512</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="campaigns.html">Campaigns</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>45 Green Park Road, New Delhi - 110016</p>
+        <p>Email: help@hopehandsngo.org</p>
+        <p>Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">FB</a>
+          <a href="https://instagram.com" target="_blank">IG</a>
+          <a href="https://youtube.com" target="_blank">YT</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Hope Hands Foundation. Simple Student Project Website.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
