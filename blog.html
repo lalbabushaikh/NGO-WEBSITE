@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog &amp; News | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html" class="active">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Blog &amp; News</h1>
+    <p>Read NGO news, awareness articles, success stories, and official press releases.</p>
+  </div>
+
+  <section>
+    <div class="container">
+      <!-- Search Blog -->
+      <div class="search-box">
+        <input type="text" id="blogSearchInput" placeholder="Search articles, news, or stories..." onkeyup="searchBlogPosts()">
+      </div>
+
+      <!-- Blog Categories -->
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterItems('all', this, '.blog-card')">All Posts</button>
+        <button class="filter-btn" onclick="filterItems('news', this, '.blog-card')">NGO News</button>
+        <button class="filter-btn" onclick="filterItems('awareness', this, '.blog-card')">Awareness Articles</button>
+        <button class="filter-btn" onclick="filterItems('stories', this, '.blog-card')">Success Stories</button>
+        <button class="filter-btn" onclick="filterItems('press', this, '.blog-card')">Press Releases</button>
+      </div>
+
+      <p id="noBlogResult" style="display: none; text-align: center; color: #c62828; font-weight: bold;">
+        No articles matched your search. Try another word!
+      </p>
+
+      <div class="grid-3">
+        <!-- NGO News -->
+        <div class="card blog-card" data-category="news">
+          <img src="images/education.svg" alt="NGO News">
+          <span class="badge">NGO News</span>
+          <h3>6th Evening Learning Center Opened in Rampur</h3>
+          <p><small>Published: 15 Nov 2026</small></p>
+          <p>Our newest center welcomes 120 students with free textbooks, solar lamps, and volunteer teachers.</p>
+          <button class="btn" onclick="openModal('6th Evening Learning Center Opened', '<p><strong>Category:</strong> NGO News | <strong>Date:</strong> 15 Nov 2026</p><p>Hope Hands Foundation inaugurated its 6th evening learning center in Rampur village. The center has 3 bright classrooms, a mini-library of 500 storybooks, and 6 volunteer tutors helping students from Classes 1 to 9.</p>')">Read More</button>
+        </div>
+
+        <!-- Awareness Articles -->
+        <div class="card blog-card" data-category="awareness">
+          <img src="images/environment.svg" alt="Awareness Article">
+          <span class="badge">Awareness Articles</span>
+          <h3>5 Simple Ways Students Can Reduce Plastic Waste</h3>
+          <p><small>Published: 08 Nov 2026</small></p>
+          <p>Carry cloth bags, use steel water bottles, and start a recycling bin in your school classroom.</p>
+          <button class="btn" onclick="openModal('5 Ways Students Can Reduce Plastic', '<p><strong>Category:</strong> Awareness Articles | <strong>Date:</strong> 08 Nov 2026</p><ol style=\'padding-left:18px;\'><li>Use a reusable steel water bottle instead of buying plastic bottles.</li><li>Carry a cloth bag for groceries and stationery.</li><li>Say no to plastic straws and disposable plates.</li><li>Separate wet and dry waste at home and school.</li><li>Join a neighborhood clean-up drive once a month!</li></ol>')">Read More</button>
+        </div>
+
+        <!-- Success Stories -->
+        <div class="card blog-card" data-category="stories">
+          <img src="images/story1.svg" alt="Aarav Story">
+          <span class="badge badge-orange">Success Stories</span>
+          <h3>How Aarav Scored 92% in Class 10 Exams</h3>
+          <p><small>Published: 28 Oct 2026</small></p>
+          <p>Two years ago Aarav had stopped going to school. With free tutoring and books, he topped his class.</p>
+          <button class="btn" onclick="openModal('Success Story: Aarav', '<p><strong>Category:</strong> Success Stories</p><p>Aarav joined Hope Hands Evening Center in Class 8 when his family could not afford tuition or reference books. With patient mentoring by volunteer Rohan Verma and free study kits, Aarav scored 92% in his board exams and now wants to become a civil engineer.</p>')">Read More</button>
+        </div>
+
+        <!-- Press Releases -->
+        <div class="card blog-card" data-category="press">
+          <img src="images/health.svg" alt="Press Release">
+          <span class="badge">Press Releases</span>
+          <h3>Press Release: 65th Free Medical Camp Crosses 4,500 Patients</h3>
+          <p><small>Published: 18 Oct 2026</small></p>
+          <p>Hope Hands Foundation and City Care Hospital celebrate milestone of serving 22 rural villages.</p>
+          <button class="btn" onclick="openModal('Press Release: 65th Medical Camp', '<p><strong>Category:</strong> Press Releases | <strong>Date:</strong> 18 Oct 2026</p><p>NEW DELHI: Hope Hands Foundation announced today that its Mobile Health Clinic completed its 65th camp, providing free doctor consultations, eye checkups, and medicines to over 4,500 villagers since launch.</p>')">Read More</button>
+        </div>
+
+        <!-- Awareness Articles -->
+        <div class="card blog-card" data-category="awareness">
+          <img src="images/child.svg" alt="Child Nutrition">
+          <span class="badge">Awareness Articles</span>
+          <h3>Why Healthy Breakfast Matters for School Kids</h3>
+          <p><small>Published: 05 Oct 2026</small></p>
+          <p>Good nutrition improves memory, attendance, and energy levels during school hours.</p>
+          <button class="btn" onclick="openModal('Why Healthy Breakfast Matters', '<p><strong>Category:</strong> Awareness Articles</p><p>Children who eat a balanced morning meal with grains, milk, or fruits concentrate better in class and stay active in sports. Our mid-day nutrition program ensures no child studies on an empty stomach.</p>')">Read More</button>
+        </div>
+
+        <!-- Success Stories -->
+        <div class="card blog-card" data-category="stories">
+          <img src="images/story2.svg" alt="Sunita Story">
+          <span class="badge badge-orange">Success Stories</span>
+          <h3>Sunita's Tailoring Shop Inspires 20 Women</h3>
+          <p><small>Published: 20 Sep 2026</small></p>
+          <p>After learning stitching at Project Swavalamban, Sunita built her own shop and employs neighbors.</p>
+          <button class="btn" onclick="openModal('Success Story: Sunita', '<p><strong>Category:</strong> Success Stories</p><p>Sunita completed our 3-month free tailoring course in 2024 and received a sewing machine grant. Today she stitches school uniforms and earns a steady monthly income to educate her four children.</p>')">Read More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h2 id="modalTitle" style="color: #1b5e20; margin-bottom: 12px;"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
