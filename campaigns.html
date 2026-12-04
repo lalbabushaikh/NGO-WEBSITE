@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaign Management | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html" class="active">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Campaign Management</h1>
+    <p>Explore our 8 active focus areas, view campaign details, and browse our campaign gallery.</p>
+  </div>
+
+  <!-- Filter & 8 Campaign Categories -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">All NGO Campaigns</h2>
+      <p class="section-subtitle">Click a category below to filter campaigns or click "Campaign Details" for full info.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterItems('all', this, '.campaign-card')">All Campaigns</button>
+        <button class="filter-btn" onclick="filterItems('education', this, '.campaign-card')">Education</button>
+        <button class="filter-btn" onclick="filterItems('health', this, '.campaign-card')">Health</button>
+        <button class="filter-btn" onclick="filterItems('women', this, '.campaign-card')">Women's Empowerment</button>
+        <button class="filter-btn" onclick="filterItems('child', this, '.campaign-card')">Child Welfare</button>
+        <button class="filter-btn" onclick="filterItems('environment', this, '.campaign-card')">Environmental</button>
+        <button class="filter-btn" onclick="filterItems('animal', this, '.campaign-card')">Animal Welfare</button>
+        <button class="filter-btn" onclick="filterItems('disaster', this, '.campaign-card')">Disaster Relief</button>
+        <button class="filter-btn" onclick="filterItems('community', this, '.campaign-card')">Community Development</button>
+      </div>
+
+      <div class="grid-3">
+        <!-- 1. Education Campaigns -->
+        <div class="card campaign-card" data-category="education">
+          <img src="images/education.svg" alt="Education Campaigns">
+          <span class="badge">Education Campaigns</span>
+          <h3>Vidya School Kit &amp; Library Drive</h3>
+          <p>Supplying school bags, textbooks, uniforms, and mini-libraries to rural primary schools.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 78%;">78% Funded</div></div>
+          <button class="btn" onclick="openModal('Education Campaign: Vidya School Kit Drive', '<p><strong>Goal:</strong> Rs. 2,50,000 | <strong>Raised:</strong> Rs. 1,95,000</p><p><strong>Beneficiaries:</strong> 1,000 students in 12 village schools.</p><p><strong>Activities:</strong> Distributing notebooks, geometry boxes, school bags, and solar study lamps.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Education</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 2. Health Campaigns -->
+        <div class="card campaign-card" data-category="health">
+          <img src="images/health.svg" alt="Health Campaigns">
+          <span class="badge">Health Campaigns</span>
+          <h3>Healthy Village Mobile Clinic</h3>
+          <p>Weekly doctor visits, free eye checkups, blood tests, and essential medicines for families.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 65%;">65% Funded</div></div>
+          <button class="btn" onclick="openModal('Health Campaign: Mobile Clinic', '<p><strong>Goal:</strong> Rs. 3,00,000 | <strong>Raised:</strong> Rs. 1,95,000</p><p><strong>Beneficiaries:</strong> 4,500 villagers across 22 villages.</p><p><strong>Activities:</strong> Free checkups, spectacles for seniors, and maternal nutrition kits.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Health</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 3. Women's Empowerment -->
+        <div class="card campaign-card" data-category="women">
+          <img src="images/women.svg" alt="Women's Empowerment">
+          <span class="badge">Women's Empowerment</span>
+          <h3>Saksham Skill &amp; Sewing Program</h3>
+          <p>Free tailoring, computer literacy, and small-business training for rural women.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 82%;">82% Funded</div></div>
+          <button class="btn" onclick="openModal('Women Empowerment: Saksham Program', '<p><strong>Goal:</strong> Rs. 1,80,000 | <strong>Raised:</strong> Rs. 1,47,600</p><p><strong>Beneficiaries:</strong> 250 women forming 20 Self-Help Groups.</p><p><strong>Activities:</strong> 3-month certified sewing &amp; computer courses plus sewing machine grants.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Women Empowerment</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 4. Child Welfare -->
+        <div class="card campaign-card" data-category="child">
+          <img src="images/child.svg" alt="Child Welfare">
+          <span class="badge">Child Welfare</span>
+          <h3>Safe Childhood &amp; Mid-Day Nutrition</h3>
+          <p>Nutritious daily meals, child protection awareness, and safe daycare for working parents' kids.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 72%;">72% Funded</div></div>
+          <button class="btn" onclick="openModal('Child Welfare: Safe Childhood', '<p><strong>Goal:</strong> Rs. 2,20,000 | <strong>Raised:</strong> Rs. 1,58,400</p><p><strong>Beneficiaries:</strong> 600 children aged 4 to 14 years.</p><p><strong>Activities:</strong> Healthy hot meals, regular growth checkups, and art &amp; sports workshops.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Child Welfare</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 5. Environmental Campaigns -->
+        <div class="card campaign-card" data-category="environment">
+          <img src="images/environment.svg" alt="Environmental Campaigns">
+          <span class="badge">Environmental Campaigns</span>
+          <h3>Green Earth &amp; Zero Plastic Drive</h3>
+          <p>Planting 15,000 trees, setting up school compost pits, and cleaning neighborhood parks.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 90%;">90% Funded</div></div>
+          <button class="btn" onclick="openModal('Environmental Campaign: Green Earth', '<p><strong>Goal:</strong> Rs. 1,20,000 | <strong>Raised:</strong> Rs. 1,08,000</p><p><strong>Impact:</strong> 15,000 native saplings planted with 85% survival rate.</p><p><strong>Activities:</strong> Tree guards, cloth bag workshops, and rainwater harvesting in schools.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Environment</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 6. Animal Welfare -->
+        <div class="card campaign-card" data-category="animal">
+          <img src="images/animal.svg" alt="Animal Welfare">
+          <span class="badge">Animal Welfare</span>
+          <h3>Paws Care Rescue &amp; Vaccination</h3>
+          <p>Providing food, first aid, anti-rabies vaccination, and shelter for injured stray animals.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 60%;">60% Funded</div></div>
+          <button class="btn" onclick="openModal('Animal Welfare: Paws Care', '<p><strong>Goal:</strong> Rs. 1,00,000 | <strong>Raised:</strong> Rs. 60,000</p><p><strong>Impact:</strong> 620 stray dogs and cows treated and vaccinated this year.</p><p><strong>Activities:</strong> Reflective collars for street dogs, water bowls in summer, and vet care.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Animal Welfare</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 7. Disaster Relief -->
+        <div class="card campaign-card" data-category="disaster">
+          <img src="images/disaster.svg" alt="Disaster Relief">
+          <span class="badge badge-orange">Disaster Relief</span>
+          <h3>Emergency Flood &amp; Winter Relief</h3>
+          <p>Quick delivery of dry rations, tarpaulins, clean water tablets, and warm blankets during crises.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 75%;">75% Funded</div></div>
+          <button class="btn" onclick="openModal('Disaster Relief Fund', '<p><strong>Goal:</strong> Rs. 3,50,000 | <strong>Raised:</strong> Rs. 2,62,500</p><p><strong>Beneficiaries:</strong> 1,500 affected families.</p><p><strong>Activities:</strong> Ready-to-dispatch family relief kits with rice, dal, blankets, and first-aid.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Disaster Relief</a></p>')">Campaign Details</button>
+        </div>
+
+        <!-- 8. Community Development -->
+        <div class="card campaign-card" data-category="community">
+          <img src="images/community.svg" alt="Community Development">
+          <span class="badge">Community Development</span>
+          <h3>Solar Lights &amp; Clean Water Hubs</h3>
+          <p>Installing solar street lights and community water purifiers in underserved neighborhoods.</p>
+          <div class="progress-wrap"><div class="progress-fill" style="width: 68%;">68% Funded</div></div>
+          <button class="btn" onclick="openModal('Community Development Campaign', '<p><strong>Goal:</strong> Rs. 4,00,000 | <strong>Raised:</strong> Rs. 2,72,000</p><p><strong>Impact:</strong> 45 solar street lights and 8 water ATMs installed.</p><p><strong>Activities:</strong> Safe evening streets for women and clean drinking water for 1,200 homes.</p><p><a href=\'donate.html\' class=\'btn btn-orange\'>Donate to Community</a></p>')">Campaign Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaign Gallery -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Campaign Gallery</h2>
+      <p class="section-subtitle">Snapshots from our campaigns across education, health, environment, and community care.</p>
+      <div class="grid-4">
+        <div class="card" style="padding: 10px;">
+          <img src="images/education.svg" alt="School kit distribution">
+          <p style="margin: 0; text-align: center;"><strong>Education Drive</strong></p>
+        </div>
+        <div class="card" style="padding: 10px;">
+          <img src="images/health.svg" alt="Medical camp">
+          <p style="margin: 0; text-align: center;"><strong>Medical Checkup</strong></p>
+        </div>
+        <div class="card" style="padding: 10px;">
+          <img src="images/women.svg" alt="Tailoring class">
+          <p style="margin: 0; text-align: center;"><strong>Women Skill Training</strong></p>
+        </div>
+        <div class="card" style="padding: 10px;">
+          <img src="images/environment.svg" alt="Tree plantation">
+          <p style="margin: 0; text-align: center;"><strong>Tree Plantation</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaign Details Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h2 id="modalTitle" style="color: #1b5e20; margin-bottom: 12px;"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Hope Hands Foundation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span>HH</span> Hope Hands NGO</a>
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="blog.html">Blog &amp; News</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-nav">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Photo &amp; Video Gallery</h1>
+    <p>Browse our photo gallery, video stories, and inspiring success story images.</p>
+  </div>
+
+  <!-- 1. Photo Gallery -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Photo Gallery</h2>
+      <p class="section-subtitle">Click a category to filter or click any photo to view it larger.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterItems('all', this, '.photo-card')">All Photos</button>
+        <button class="filter-btn" onclick="filterItems('education', this, '.photo-card')">Education</button>
+        <button class="filter-btn" onclick="filterItems('health', this, '.photo-card')">Health</button>
+        <button class="filter-btn" onclick="filterItems('environment', this, '.photo-card')">Environment</button>
+        <button class="filter-btn" onclick="filterItems('community', this, '.photo-card')">Community</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card photo-card" data-category="education" style="cursor: pointer;" onclick="openModal('Evening Learning Center', '<img src=\'images/education.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Students receiving free school kits and storybooks at Rampur Learning Center.</p>')">
+          <img src="images/education.svg" alt="Evening Learning Center">
+          <h3>Evening Learning Center</h3>
+          <p>Distribution of free school bags and science notebooks.</p>
+        </div>
+
+        <div class="card photo-card" data-category="health" style="cursor: pointer;" onclick="openModal('Village Health Camp', '<img src=\'images/health.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Doctors examining patients and distributing free medicines during Sunday camp.</p>')">
+          <img src="images/health.svg" alt="Village Health Camp">
+          <h3>Sunday Medical Camp</h3>
+          <p>Free health checkup and eye testing in Seva Nagar.</p>
+        </div>
+
+        <div class="card photo-card" data-category="environment" style="cursor: pointer;" onclick="openModal('Tree Plantation Day', '<img src=\'images/environment.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Class 8 &amp; 9 student volunteers planting 500 saplings around the school park.</p>')">
+          <img src="images/environment.svg" alt="Tree Plantation Day">
+          <h3>Green School Drive</h3>
+          <p>500 native saplings planted by school students.</p>
+        </div>
+
+        <div class="card photo-card" data-category="community" style="cursor: pointer;" onclick="openModal('Women Tailoring Graduation', '<img src=\'images/women.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Women from Self-Help Group 4 receiving their skill certificates.</p>')">
+          <img src="images/women.svg" alt="Women Tailoring">
+          <h3>Women Skill Graduation</h3>
+          <p>Empowering mothers with tailoring and business skills.</p>
+        </div>
+
+        <div class="card photo-card" data-category="community" style="cursor: pointer;" onclick="openModal('Animal Vaccination Drive', '<img src=\'images/animal.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Volunteer vets vaccinating neighborhood dogs and putting reflective collars.</p>')">
+          <img src="images/animal.svg" alt="Animal Vaccination">
+          <h3>Animal Welfare Camp</h3>
+          <p>Vaccination and reflective collars for street dogs.</p>
+        </div>
+
+        <div class="card photo-card" data-category="community" style="cursor: pointer;" onclick="openModal('Disaster Relief Packing', '<img src=\'images/disaster.svg\' style=\'width:100%; border-radius:6px; margin-bottom:10px;\'><p>Volunteers packing dry food, blankets, and water bottles for flood relief.</p>')">
+          <img src="images/disaster.svg" alt="Disaster Relief">
+          <h3>Flood Relief Packing</h3>
+          <p>Volunteers preparing 400 emergency family food kits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Video Gallery -->
+  <section class="alt-bg">
+    <div class="container">
+      <h2 class="section-title">Video Gallery</h2>
+      <p class="section-subtitle">Short documentary clips and field stories from Hope Hands Foundation.</p>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/hero1.svg" alt="Video 1">
+          <span class="badge badge-orange">Video (3:15 min)</span>
+          <h3>A Day at Rampur Learning Center</h3>
+          <p>Watch how evening classes are helping 120 children catch up in Math and English.</p>
+          <button class="btn" onclick="openModal('Video: A Day at Rampur Learning Center', '<div style=\'background:#111; color:#fff; padding:30px; text-align:center; border-radius:8px; margin-bottom:12px;\'><h4>Video Preview Player</h4><p style=\'color:#ccc;\'>Playing: A Day at Rampur Learning Center (03:15)</p><p style=\'font-size:13px; color:#a5d6a7;\'>Highlights: Morning assembly, science experiments, and book distribution.</p></div><p>Filmed by Class 9 student volunteers during Children\'s Day 2026.</p>')">Watch Video</button>
+        </div>
+
+        <div class="card">
+          <img src="images/event1.svg" alt="Video 2">
+          <span class="badge badge-orange">Video (2:40 min)</span>
+          <h3>Annual Charity Marathon Highlights</h3>
+          <p>Over 600 runners came together to support village school libraries.</p>
+          <button class="btn" onclick="openModal('Video: Charity Marathon Highlights', '<div style=\'background:#111; color:#fff; padding:30px; text-align:center; border-radius:8px; margin-bottom:12px;\'><h4>Video Preview Player</h4><p style=\'color:#ccc;\'>Playing: Annual Charity Marathon (02:40)</p><p style=\'font-size:13px; color:#a5d6a7;\'>Highlights: Flag-off, 5 KM run, medal ceremony, and student interviews.</p></div><p>Thank you to all runners, teachers, and parents!</p>')">Watch Video</button>
+        </div>
+
+        <div class="card">
+          <img src="images/hero2.svg" alt="Video 3">
+          <span class="badge badge-orange">Video (4:05 min)</span>
+          <h3>Inside Our Mobile Medical Van</h3>
+          <p>Meet Dr. Kabir Nair and see how free healthcare reaches remote villages.</p>
+          <button class="btn" onclick="openModal('Video: Inside Our Mobile Medical Van', '<div style=\'background:#111; color:#fff; padding:30px; text-align:center; border-radius:8px; margin-bottom:12px;\'><h4>Video Preview Player</h4><p style=\'color:#ccc;\'>Playing: Mobile Medical Van Tour (04:05)</p><p style=\'font-size:13px; color:#a5d6a7;\'>Highlights: Doctor checkups, medicine counter, and patient feedback.</p></div><p>Conducted every Sunday across 22 nearby villages.</p>')">Watch Video</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Success Story Images -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Success Story Images</h2>
+      <p class="section-subtitle">Faces of courage and positive change supported by your kindness.</p>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/story1.svg" alt="Aarav Story Image">
+          <h3>Aarav - Top of His Class</h3>
+          <p>From working part-time to scoring 92% in Class 10 board exams.</p>
+        </div>
+        <div class="card">
+          <img src="images/story2.svg" alt="Sunita Story Image">
+          <h3>Sunita - Independent Entrepreneur</h3>
+          <p>Runs a busy tailoring studio employing 2 other neighborhood women.</p>
+        </div>
+        <div class="card">
+          <img src="images/story3.svg" alt="Rampur Water Image">
+          <h3>Rampur - Clean Water Village</h3>
+          <p>350 families now enjoy clean, safe drinking water right in their village.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox / Video Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h2 id="modalTitle" style="color: #1b5e20; margin-bottom: 12px;"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <h4>Hope Hands Foundation</h4>
+        <p>Working together since 2018 for Education, Health, Environment, and Community Upliftment.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <p>Email: help@hopehandsngo.org | Phone: +91 98765 43210</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://youtube.com" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Hope Hands Foundation. Simple Student Project Website.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
