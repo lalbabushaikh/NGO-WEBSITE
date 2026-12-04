@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bf360c"/>
+      <stop offset="100%" stop-color="#ff7043"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)" rx="12"/>
+  <circle cx="680" cy="90" r="70" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="110" cy="360" r="90" fill="rgba(255,255,255,0.10)"/>
+  <g transform="translate(340, 105)"><polygon points="60,15 110,95 10,95" fill="#fff"/><rect x="55" y="42" width="10" height="28" fill="#bf360c"/><circle cx="60" cy="82" r="6" fill="#bf360c"/></g>
+  <text x="400" y="305" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">Disaster Relief</text>
+  <text x="400" y="345" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.92)" text-anchor="middle">Emergency Food &amp; Shelter Kits</text>
+</svg>
